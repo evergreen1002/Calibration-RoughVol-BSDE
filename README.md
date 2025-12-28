@@ -6,11 +6,15 @@ The framework is designed to calibrate the model parameters, specifically the in
 
 
 
+
+
 ### Key features
 
 - **Deep BSDE solver**: solves the BSDE [1] using neural networks in a forward manner, with market prices as the initial condition.
 - **Flexible calibration models**: allows all the model parameters to be time-varying during calibration.
 - **Efficient simulation**: implements the mSOE scheme [2] to approximate the fractional kernel and achieves $\mathcal{O}(n)$ cost for the sampling. 
+
+
 
 
 
@@ -24,6 +28,8 @@ The project relies on the following libraries:
 
 
 
+
+
 ### Structure
 
 `Constant`: all model parameters are treated as constants during training
@@ -31,6 +37,8 @@ The project relies on the following libraries:
 `Function_H`: $H$ is parameterized by piecewise constant function while all the remaining parameters are treated as constants.
 
 `Function_xi_H`: ...
+
+
 
 
 
